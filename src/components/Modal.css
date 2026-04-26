@@ -1,0 +1,43 @@
+.modal__bg {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    background-color: #00000083;
+}
+
+.modal__btn {
+    font-size: 16px;
+    line-height: 24px;
+    border-radius: 10px;
+    border: 1px solid #2f42e8;
+    outline: none;
+    height: 32px;
+    cursor: pointer;
+    background-color: #2f42e8;
+    color: #fff;
+}
+
+.modal__dialog {
+    position: absolute;
+    display: block;
+    width: 500px;
+    height: 250px;
+    background-color: #fff;
+    top: 25%;
+}
+
+.modal__close {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    background-color: transparent;
+    cursor: pointer;
+    border: none;
+    outline: none;
+}
+
+.modal__content {
+    color: #0a0a0a;
+}
